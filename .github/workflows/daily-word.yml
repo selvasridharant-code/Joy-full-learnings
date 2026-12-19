@@ -1,0 +1,29 @@
+name: Daily Rare Word Push
+
+on:
+  schedule:
+    # 8:00 AM IST (UTC+5:30) = 02:30 UTC daily
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+
+jobs:
+  send-daily-word:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Send daily rare word push notification
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: node scripts/daily-push.mjs

@@ -1,0 +1,902 @@
+[
+  {
+    "word": "Petrichor",
+    "phonetic": "/ˈpɛtrɪkɔːr/",
+    "partOfSpeech": "noun",
+    "meaning": "The pleasant, earthy scent produced when rain falls on dry soil.",
+    "example": "After weeks of drought, the afternoon downpour filled the courtyard with rich petrichor.",
+    "etymology": "Coined in 1964 by Isabel Joy Bear and Richard Thomas from Greek 'petra' (stone) and 'ichor' (the ethereal fluid in the veins of the gods).",
+    "tamilMeaning": "காய்ந்த மண்ணில் மழை விழும்போது எழும் இனிய மண் வாசனை."
+  },
+  {
+    "word": "Sonder",
+    "phonetic": "/ˈsɒndər/",
+    "partOfSpeech": "noun",
+    "meaning": "The profound realization that every random passerby is living a life as vivid and complex as your own.",
+    "example": "Watching commuters hurry past the train window, she was struck by a quiet wave of sonder.",
+    "etymology": "Coined by John Koenig in 'The Dictionary of Obscure Sorrows', blended from German 'sonder-' (special) and French 'sonder' (to probe).",
+    "tamilMeaning": "கடந்து செல்லும் ஒவ்வொருவரும் நம்மைப் போலவே ஆழமான, சிக்கலான வாழ்க்கையை வாழ்கிறார்கள் என்ற உணர்வு."
+  },
+  {
+    "word": "Vellichor",
+    "phonetic": "/ˈvɛlɪkɔːr/",
+    "partOfSpeech": "noun",
+    "meaning": "The strange wistfulness of used bookstores, infused with the passage of time and unread stories.",
+    "example": "He lingered among the towering oak shelves, breathing in the dusty vellichor of forgotten paperbacks.",
+    "etymology": "Coined by John Koenig, combining 'vellum' (parchment) and 'ichor' (essence).",
+    "tamilMeaning": "பழைய புத்தகக் கடைகளில் பழைய காகிதங்களும் காலத்தின் சுவடும் தரும் இனிய ஏக்கம்."
+  },
+  {
+    "word": "Apricity",
+    "phonetic": "/əˈprɪsɪti/",
+    "partOfSpeech": "noun",
+    "meaning": "The warmth of the sun in winter.",
+    "example": "They sat on the stone bench, soaking up the unexpected apricity of a crisp January noon.",
+    "etymology": "From Latin 'apricitas' (sunny warmth), derived from 'apricus' (warmed by the sun); recorded in Henry Cockeram's 1623 dictionary.",
+    "tamilMeaning": "குளிர்காலத்தில் கிடைக்கும் இதமான சூரிய வெப்பம்."
+  },
+  {
+    "word": "Mellifluous",
+    "phonetic": "/məˈlɪfluəs/",
+    "partOfSpeech": "adjective",
+    "meaning": "Sweetly or smoothly flowing, especially of a voice or piece of music.",
+    "example": "The cellist drew a mellifluous phrase that seemed to hang effortlessly in the hall.",
+    "etymology": "From Late Latin 'mellifluus', from 'mel' (honey) + 'fluere' (to flow).",
+    "tamilMeaning": "தேன் போல் இனிமையாகவும் மென்மையாகவும் ஒலிக்கும் குரல் அல்லது இசை."
+  },
+  {
+    "word": "Quiddity",
+    "phonetic": "/ˈkwɪdɪti/",
+    "partOfSpeech": "noun",
+    "meaning": "The inherent nature or essential quality that makes a thing what it is.",
+    "example": "No photograph could quite capture the quiddity of that coastal village at dawn.",
+    "etymology": "From Medieval Latin 'quidditas', from Latin 'quid' (what), coined by scholastic philosophers to translate Aristotle's 'to ti en einai'.",
+    "tamilMeaning": "ஒரு பொருளின் உண்மையான சாராம்சம் அல்லது அடிப்படை இயல்பு."
+  },
+  {
+    "word": "Susurrus",
+    "phonetic": "/suːˈsʌrəs/",
+    "partOfSpeech": "noun",
+    "meaning": "A soft, whispering, or rustling sound.",
+    "example": "Only the susurrus of wind through the dry reeds broke the twilight stillness.",
+    "etymology": "Directly from Latin 'susurrus' (a murmur, whisper, or hum), imitative of the sound.",
+    "tamilMeaning": "மென்மையான முணுமுணுப்பு அல்லது இலைகள் அசையும் மெல்லிய சத்தம்."
+  },
+  {
+    "word": "Eunoia",
+    "phonetic": "/juːˈnɔɪə/",
+    "partOfSpeech": "noun",
+    "meaning": "A well-minded state of goodwill and balanced, benevolent thinking.",
+    "example": "In classical rhetoric, a speaker earns trust by projecting eunoia toward the audience.",
+    "etymology": "From Ancient Greek 'eunoia' (goodwill), from 'eu-' (well) + 'nous' (mind); the shortest English word containing all five main vowels.",
+    "tamilMeaning": "நல்லெண்ணமும் தெளிவான, சமநிலையான சிந்தனையும் கொண்ட மனநிலை."
+  },
+  {
+    "word": "Redamancy",
+    "phonetic": "/rɪˈdæmənsi/",
+    "partOfSpeech": "noun",
+    "meaning": "The act of loving someone in return; fully reciprocated love.",
+    "example": "Their decades-long correspondence was a quiet testament to enduring redamancy.",
+    "etymology": "From Latin 'redamare' (to love back), formed from 're-' (back) + 'amare' (to love).",
+    "tamilMeaning": "நாம் ஒருவரை நேசிப்பது போலவே அவரும் நம்மைத் திருப்பி நேசிக்கும் அன்பு."
+  },
+  {
+    "word": "Nemophilist",
+    "phonetic": "/nɪˈmɒfɪlɪst/",
+    "partOfSpeech": "noun",
+    "meaning": "A person who is deeply fond of forests, woods, and woodland solitude.",
+    "example": "As a lifelong nemophilist, she spent every autumn weekend mapping old-growth trails.",
+    "etymology": "From Greek 'nemos' (woodland glade) + '-philos' (loving).",
+    "tamilMeaning": "காடுகள், மரங்கள் மற்றும் வனத்தின் அமைதியை ஆழமாக நேசிப்பவர்."
+  },
+  {
+    "word": "Psithurism",
+    "phonetic": "/ˈsɪθjʊərɪzəm/",
+    "partOfSpeech": "noun",
+    "meaning": "The sound of wind rustling through tree leaves.",
+    "example": "The gentle psithurism of the birches lulled the hikers into an unhurried silence.",
+    "etymology": "From Ancient Greek 'psithurisma' (whispering), from 'psithuros' (whispering).",
+    "tamilMeaning": "மரங்களின் இலைகளுக்கு இடையே காற்று வீசும்போது எழும் மெல்லிய சலசலப்பு."
+  },
+  {
+    "word": "Ineffable",
+    "phonetic": "/ɪnˈɛfəbəl/",
+    "partOfSpeech": "adjective",
+    "meaning": "Too great, sacred, or extreme to be expressed or described in words.",
+    "example": "Standing above the cloud line at sunrise brought an ineffable sense of stillness.",
+    "etymology": "From Latin 'ineffabilis' (unutterable), from 'in-' (not) + 'effabilis' (utterable).",
+    "tamilMeaning": "வார்த்தைகளால் விவரிக்க முடியாத அளவுக்கு மேலான அல்லது புனிதமான."
+  },
+  {
+    "word": "Hiraeth",
+    "phonetic": "/ˈhɪəraɪθ/",
+    "partOfSpeech": "noun",
+    "meaning": "A deep, wistful longing for a home, time, or place to which one cannot return.",
+    "example": "Old folk melodies always stirred a bittersweet hiraeth for the valleys of her childhood.",
+    "etymology": "Borrowed from Welsh 'hiraeth' (longing, homesickness), related to 'hir' (long).",
+    "tamilMeaning": "திரும்பிச் செல்ல முடியாத பழைய வீடு அல்லது காலத்தின் மீதான ஆழமான ஏக்கம்."
+  },
+  {
+    "word": "Numinous",
+    "phonetic": "/ˈnjuːmɪnəs/",
+    "partOfSpeech": "adjective",
+    "meaning": "Having a strong spiritual or mysterious quality that evokes awe and reverence.",
+    "example": "Candlelight flickering across the ancient stone arches gave the nave a numinous aura.",
+    "etymology": "From Latin 'numen' (divine will or presence), popularized in English by Rudolf Otto in 1923.",
+    "tamilMeaning": "பயபக்தியும் ஆன்மீக வியப்பும் ஏற்படுத்தும் மர்மமான அழகு."
+  },
+  {
+    "word": "Clinomania",
+    "phonetic": "/ˌklaɪnəˈmeɪniə/",
+    "partOfSpeech": "noun",
+    "meaning": "An excessive desire to stay in bed.",
+    "example": "Rain tapping against the windowpane on a Sunday morning is the surest trigger of clinomania.",
+    "etymology": "From Greek 'kline' (bed) + 'mania' (madness, obsession).",
+    "tamilMeaning": "படுக்கையிலேயே தொடர்ந்து படுத்திருக்க வேண்டும் என்ற அதீத ஆசை."
+  },
+  {
+    "word": "Nyctophilia",
+    "phonetic": "/ˌnɪktəˈfɪliə/",
+    "partOfSpeech": "noun",
+    "meaning": "A strong preference for or comfort found in darkness and the night.",
+    "example": "Driven by nyctophilia, the astronomer felt most alive long after the city went to sleep.",
+    "etymology": "From Greek 'nyx, nyktos' (night) + 'philia' (fondness).",
+    "tamilMeaning": "இரவையும் இருளையும் பெரிதும் விரும்பும் மனநிலை."
+  },
+  {
+    "word": "Serein",
+    "phonetic": "/səˈreɪn/",
+    "partOfSpeech": "noun",
+    "meaning": "Fine, light rain falling from a clear, cloudless sky at dusk or after sunset.",
+    "example": "We stepped onto the terrace and felt a cool serein despite the visible stars overhead.",
+    "etymology": "From French 'serein' (evening dew), from Latin 'serenus' (clear, serene).",
+    "tamilMeaning": "மாலை அல்லது இரவில் மேகமற்ற தெளிவான வானத்திலிருந்து பெய்யும் மெல்லிய தூறல்."
+  },
+  {
+    "word": "Komorebi",
+    "phonetic": "/ˌkoʊmoʊˈrɛbi/",
+    "partOfSpeech": "noun",
+    "meaning": "The dappled sunlight that filters through the leaves of trees.",
+    "example": "The forest path glowed with shifting patterns of golden komorebi.",
+    "etymology": "From Japanese 木漏れ日 ('komorebi'): 'ko' (tree), 'more' (leaking through), 'bi' (sun).",
+    "tamilMeaning": "மரங்களின் இலைகளுக்கு இடையே வடிகட்டி விழும் சூரிய ஒளிக்கதிர்கள்."
+  },
+  {
+    "word": "Fernweh",
+    "phonetic": "/ˈfɛərnveɪ/",
+    "partOfSpeech": "noun",
+    "meaning": "An ache or longing for distant, unfamiliar places; a deep form of wanderlust.",
+    "example": "Staring at maritime maps in midwinter only sharpened his fernweh.",
+    "etymology": "From German 'fern' (far) + 'Weh' (pain, woe), coined as the opposite of 'Heimweh' (homesickness).",
+    "tamilMeaning": "தூர தேசங்களுக்கும் புதிய இடங்களுக்கும் செல்ல வேண்டும் என்ற ஆழமான ஏக்கம்."
+  },
+  {
+    "word": "Palimpsest",
+    "phonetic": "/ˈpælɪmpsɛst/",
+    "partOfSpeech": "noun",
+    "meaning": "A manuscript or surface that has been scraped clean and reused, still bearing faint traces of earlier writing.",
+    "example": "The old quarter of the city is an architectural palimpsest of Roman walls and modern cafés.",
+    "etymology": "From Greek 'palimpsestos' (scraped again), from 'palin' (again) + 'psen' (to rub smooth).",
+    "tamilMeaning": "பழைய எழுத்துகளை அழித்து மீண்டும் எழுதப்பட்டாலும் பழைய தடயங்கள் தெரியும் ஏடு அல்லது இடம்."
+  },
+  {
+    "word": "Defenestration",
+    "phonetic": "/diːˌfɛnɪˈstreɪʃən/",
+    "partOfSpeech": "noun",
+    "meaning": "The act of throwing someone or something out of a window.",
+    "example": "The 1618 Defenestration of Prague sparked the Thirty Years' War.",
+    "etymology": "From Latin 'de-' (out of) + 'fenestra' (window).",
+    "tamilMeaning": "ஒருவரை அல்லது ஒரு பொருளை ஜன்னல் வழியாக வெளியே தூக்கி எறியும் செயல்."
+  },
+  {
+    "word": "Borborygmus",
+    "phonetic": "/ˌbɔːrbəˈrɪɡməs/",
+    "partOfSpeech": "noun",
+    "meaning": "A rumbling or gurgling noise produced by the movement of fluid and gas in the intestines.",
+    "example": "During the silent exam hall, an untimely borborygmus echoed from the back row.",
+    "etymology": "From Greek 'borborygmos', imitative of stomach rumbling.",
+    "tamilMeaning": "வயிற்றில் பசி அல்லது வாயு நகர்வதால் எழும் கடமுடா சத்தம்."
+  },
+  {
+    "word": "Callipygian",
+    "phonetic": "/ˌkælɪˈpɪdʒiən/",
+    "partOfSpeech": "adjective",
+    "meaning": "Having finely proportioned buttocks.",
+    "example": "Art historians often cite the Aphrodite Kallipygos as a classic callipygian sculpture.",
+    "etymology": "From Greek 'kallipygos', from 'kallos' (beauty) + 'pyge' (buttocks).",
+    "tamilMeaning": "அழகிய வடிவமைப்பு கொண்ட."
+  },
+  {
+    "word": "Cacophony",
+    "phonetic": "/kəˈkɒfəni/",
+    "partOfSpeech": "noun",
+    "meaning": "A harsh, discordant mixture of sounds.",
+    "example": "Morning rush hour unleashed a cacophony of horns, brakes, and construction drills.",
+    "etymology": "From Greek 'kakophonia', from 'kakos' (bad) + 'phone' (voice, sound).",
+    "tamilMeaning": "காதை வருத்தும் கரடுமுரடான, இசைவற்ற சத்தங்களின் கலவை."
+  },
+  {
+    "word": "Sesquipedalian",
+    "phonetic": "/ˌsɛskwɪpɪˈdeɪliən/",
+    "partOfSpeech": "adjective",
+    "meaning": "Characterized by long words; given to using polysyllabic vocabulary.",
+    "example": "His sesquipedalian prose delighted lexicographers but baffled casual readers.",
+    "etymology": "From Latin 'sesquipedalis' (a foot and a half long), coined by Horace in 'Ars Poetica'.",
+    "tamilMeaning": "மிக நீளமான வார்த்தைகளைப் பயன்படுத்தும் இயல்புடைய."
+  },
+  {
+    "word": "Limerence",
+    "phonetic": "/ˈlɪmərəns/",
+    "partOfSpeech": "noun",
+    "meaning": "An involuntary state of intense romantic infatuation and longing for reciprocation.",
+    "example": "What she mistook for lasting devotion turned out to be a brief season of limerence.",
+    "etymology": "Coined by psychologist Dorothy Tennov in 1979 without a specific root, chosen for its euphonious sound.",
+    "tamilMeaning": "ஒருவர் மீது ஏற்படும் தீவிரமான, கட்டுப்படுத்த முடியாத காதல் ஈர்ப்பும் ஏக்கமும்."
+  },
+  {
+    "word": "Tsundoku",
+    "phonetic": "/tsʊnˈdoʊkuː/",
+    "partOfSpeech": "noun",
+    "meaning": "The habit of acquiring books and letting them pile up unread.",
+    "example": "Her nightstand was a leaning monument to years of joyful tsundoku.",
+    "etymology": "From Japanese 積ん読 ('tsundoku'): 'tsunde-oku' (to pile up for later) blended with 'dokusho' (reading books).",
+    "tamilMeaning": "புத்தகங்களை வாங்கிப் படிக்காமல் குவித்து வைக்கும் பழக்கம்."
+  },
+  {
+    "word": "Velleity",
+    "phonetic": "/vɛˈliːɪti/",
+    "partOfSpeech": "noun",
+    "meaning": "A wish or inclination not strong enough to lead to action.",
+    "example": "Learning to play the violin remained a pleasant velleity he never pursued.",
+    "etymology": "From Medieval Latin 'velleitas', from Latin 'velle' (to wish, to will).",
+    "tamilMeaning": "செயலில் இறங்காத அளவுக்கு பலவீனமான வெறும் விருப்பம்."
+  },
+  {
+    "word": "Tergiversate",
+    "phonetic": "/ˈtɜːrdʒɪvərseɪt/",
+    "partOfSpeech": "verb",
+    "meaning": "To make conflicting or evasive statements; to equivocate or desert a cause.",
+    "example": "Pressed for a direct answer, the spokesperson began to tergiversate.",
+    "etymology": "From Latin 'tergiversari' (to turn one's back), from 'tergum' (back) + 'vertere' (to turn).",
+    "tamilMeaning": "நேரடியாகப் பதில் சொல்லாமல் நழுவுதல் அல்லது நிலைப்பாட்டை மாற்றுதல்."
+  },
+  {
+    "word": "Obfuscate",
+    "phonetic": "/ˈɒbfʌskeɪt/",
+    "partOfSpeech": "verb",
+    "meaning": "To render obscure, unclear, or unintelligible.",
+    "example": "Dense legal jargon often serves to obfuscate rather than clarify simple obligations.",
+    "etymology": "From Latin 'obfuscare' (to darken), from 'ob-' (over) + 'fuscus' (dark).",
+    "tamilMeaning": "தெளிவாக உள்ளதை வேண்டுமென்றே குழப்பமாகவும் புரியாததாகவும் மாற்றுதல்."
+  },
+  {
+    "word": "Perspicacious",
+    "phonetic": "/ˌpɜːrspɪˈkeɪʃəs/",
+    "partOfSpeech": "adjective",
+    "meaning": "Having a ready insight into and keen understanding of subtle things.",
+    "example": "Her perspicacious critique spotted the flaw in the argument within seconds.",
+    "etymology": "From Latin 'perspicax' (sharp-sighted), from 'perspicere' (to see through).",
+    "tamilMeaning": "நுட்பமான விஷயங்களை விரைவாகப் புரிந்துகொள்ளும் கூர்மையான அறிவுடைய."
+  },
+  {
+    "word": "Pulchritude",
+    "phonetic": "/ˈpʌlkrɪtjuːd/",
+    "partOfSpeech": "noun",
+    "meaning": "Physical beauty and grace.",
+    "example": "Despite its harsh-sounding consonants, 'pulchritude' describes breathtaking beauty.",
+    "etymology": "From Latin 'pulchritudo' (beauty), from 'pulcher' (beautiful).",
+    "tamilMeaning": "கவர்ச்சியான உடல் அழகும் நேர்த்தியும்."
+  },
+  {
+    "word": "Equanimity",
+    "phonetic": "/ˌɛkwəˈnɪmɪti/",
+    "partOfSpeech": "noun",
+    "meaning": "Mental calmness, composure, and evenness of temper, especially in difficult situations.",
+    "example": "She received both sudden praise and sharp criticism with remarkable equanimity.",
+    "etymology": "From Latin 'aequanimitas', from 'aequus' (even) + 'animus' (mind, spirit).",
+    "tamilMeaning": "கடினமான சூழலிலும் மனம் கலங்காமல் இருக்கும் அமைதியும் சமநிலையும்."
+  },
+  {
+    "word": "Ephemeral",
+    "phonetic": "/ɪˈfɛmərəl/",
+    "partOfSpeech": "adjective",
+    "meaning": "Lasting for a very short time.",
+    "example": "Cherry blossoms are prized precisely because their beauty is so ephemeral.",
+    "etymology": "From Greek 'ephemeros' (lasting only a day), from 'epi-' (on) + 'hemera' (day).",
+    "tamilMeaning": "மிகக் குறுகிய காலம் மட்டுமே நீடிக்கும்; நிலையற்ற."
+  },
+  {
+    "word": "Halcyon",
+    "phonetic": "/ˈhælsiən/",
+    "partOfSpeech": "adjective",
+    "meaning": "Denoting a period of time in the past that was idyllically happy and peaceful.",
+    "example": "They reminisced about the halcyon summers spent sailing along the coast.",
+    "etymology": "From Greek 'alkyon' (kingfisher), fabled to calm the winter seas while nesting.",
+    "tamilMeaning": "மிகவும் அமைதியான, மகிழ்ச்சியான கடந்த காலப் பொற்காலம்."
+  },
+  {
+    "word": "Serendipity",
+    "phonetic": "/ˌsɛrənˈdɪpɪti/",
+    "partOfSpeech": "noun",
+    "meaning": "The occurrence of fortunate discoveries by chance and sagacity.",
+    "example": "Finding that out-of-print atlas in a dusty bin was pure serendipity.",
+    "etymology": "Coined by Horace Walpole in 1754 from the Persian fairy tale 'The Three Princes of Serendip'.",
+    "tamilMeaning": "எதிர்பாராமல் தற்செயலாகக் கிடைக்கும் இனிய அதிர்ஷ்டம் அல்லது கண்டுபிடிப்பு."
+  },
+  {
+    "word": "Solitude",
+    "phonetic": "/ˈsɒlɪtjuːd/",
+    "partOfSpeech": "noun",
+    "meaning": "The state or situation of being peacefully alone.",
+    "example": "The cabin offered the quiet solitude he needed to finish his manuscript.",
+    "etymology": "From Latin 'solitudo' (loneliness), from 'solus' (alone).",
+    "tamilMeaning": "அமைதியான, இனிமையான தனிமை நிலை."
+  },
+  {
+    "word": "Labyrinthine",
+    "phonetic": "/ˌlæbəˈrɪnθaɪn/",
+    "partOfSpeech": "adjective",
+    "meaning": "Intricate, twisting, and confusing like a labyrinth.",
+    "example": "We wandered through the labyrinthine alleys of the medieval medina.",
+    "etymology": "From Greek 'labyrinthos' (maze), famously associated with Daedalus in Crete.",
+    "tamilMeaning": "புதிர் பாதை போல மிகவும் சிக்கலான மற்றும் வளைந்து நெளிந்து செல்லும்."
+  },
+  {
+    "word": "Diaphanous",
+    "phonetic": "/daɪˈæfənəs/",
+    "partOfSpeech": "adjective",
+    "meaning": "Light, delicate, and translucent.",
+    "example": "Diaphanous linen curtains billowed gently in the sea breeze.",
+    "etymology": "From Greek 'diaphanes' (transparent), from 'dia-' (through) + 'phainein' (to show).",
+    "tamilMeaning": "மிக மெல்லிய, ஒளி ஊடுருவும் தன்மையுடைய."
+  },
+  {
+    "word": "Incandescent",
+    "phonetic": "/ˌɪnkænˈdɛsənt/",
+    "partOfSpeech": "adjective",
+    "meaning": "Emitting light as a result of being heated; brilliantly passionate or radiant.",
+    "example": "The violinist gave an incandescent performance that brought the audience to its feet.",
+    "etymology": "From Latin 'incandescere' (to glow white-hot), from 'in-' + 'candere' (to shine).",
+    "tamilMeaning": "அதிக வெப்பத்தால் ஒளிரும்; அல்லது மிகுந்த ஆர்வமும் பிரகாசமும் கொண்ட."
+  },
+  {
+    "word": "Crepuscular",
+    "phonetic": "/krɪˈpʌskjʊlər/",
+    "partOfSpeech": "adjective",
+    "meaning": "Relating to or resembling twilight; active during dawn and dusk.",
+    "example": "Deer are crepuscular animals, most often spotted grazing at dusk.",
+    "etymology": "From Latin 'crepusculum' (twilight), related to 'creper' (dusky, uncertain).",
+    "tamilMeaning": "அதிகாலை மற்றும் அந்தி மாலை நேரத்தைச் சார்ந்த அல்லது அப்போது சுறுசுறுப்பாக இருக்கும்."
+  },
+  {
+    "word": "Umbra",
+    "phonetic": "/ˈʌmbrə/",
+    "partOfSpeech": "noun",
+    "meaning": "The darkest central part of a shadow, especially during an eclipse.",
+    "example": "Observers inside the Moon's umbra witnessed total solar darkness for three minutes.",
+    "etymology": "Directly from Latin 'umbra' (shade, shadow).",
+    "tamilMeaning": "கிரகணம் போன்ற நிகழ்வுகளில் உருவாகும் நிழலின் மிக இருண்ட மையப் பகுதி."
+  },
+  {
+    "word": "Penumbra",
+    "phonetic": "/pɪˈnʌmbrə/",
+    "partOfSpeech": "noun",
+    "meaning": "The partially shaded outer region of a shadow; a shadowy, uncertain borderland.",
+    "example": "Legal scholars debated the penumbra of privacy rights implied by the statute.",
+    "etymology": "Coined by Johannes Kepler in 1604 from Latin 'paene' (almost) + 'umbra' (shadow).",
+    "tamilMeaning": "மைய நிழலைச் சுற்றியுள்ள மங்கலான வெளிப்புற நிழல் பகுதி."
+  },
+  {
+    "word": "Nocturne",
+    "phonetic": "/ˈnɒktɜːrn/",
+    "partOfSpeech": "noun",
+    "meaning": "A dreamy, expressive musical composition or painting inspired by the night.",
+    "example": "Chopin's nocturnes capture the quiet melancholy of midnight hours.",
+    "etymology": "From French 'nocturne', from Latin 'nocturnus' (of the night).",
+    "tamilMeaning": "இரவு நேரத்தின் அமைதியையும் உணர்வையும் வெளிப்படுத்தும் இசை அல்லது ஓவியம்."
+  },
+  {
+    "word": "Chiaroscuro",
+    "phonetic": "/kiˌɑːrəˈskjʊəroʊ/",
+    "partOfSpeech": "noun",
+    "meaning": "The dramatic interplay of light and shadow in visual art or literature.",
+    "example": "Rembrandt mastered chiaroscuro to draw the viewer's eye toward emotion.",
+    "etymology": "From Italian 'chiaro' (clear, bright) + 'scuro' (dark, obscure).",
+    "tamilMeaning": "ஓவியம் அல்லது இலக்கியத்தில் ஒளிக்கும் இருளுக்கும் இடையேயான கூர்மையான வேறுபாடு."
+  },
+  {
+    "word": "Gossamer",
+    "phonetic": "/ˈɡɒsəmər/",
+    "partOfSpeech": "noun",
+    "meaning": "A fine, filmy cobweb floating in calm air; any delicate, sheer substance.",
+    "example": "Morning dew clung to strands of gossamer stretched between the meadow grasses.",
+    "etymology": "From Middle English 'gosesomer' (goose summer), referring to mild autumn weather when webs drift.",
+    "tamilMeaning": "காற்றில் மிதக்கும் மிக மெல்லிய சிலந்தி வலை அல்லது மென்மையான இழை."
+  },
+  {
+    "word": "Zephyr",
+    "phonetic": "/ˈzɛfər/",
+    "partOfSpeech": "noun",
+    "meaning": "A soft, gentle, refreshing breeze.",
+    "example": "A cool zephyr from the lake eased the late-summer heat.",
+    "etymology": "From Greek 'Zephyros', the personification of the mild west wind.",
+    "tamilMeaning": "மென்மையாகவும் இதமாகவும் வீசும் தென்றல் காற்று."
+  },
+  {
+    "word": "Cynosure",
+    "phonetic": "/ˈsaɪnəʃʊər/",
+    "partOfSpeech": "noun",
+    "meaning": "A person or thing that is the center of attention or admiration.",
+    "example": "With its gilded dome, the observatory became the cynosure of the hillside.",
+    "etymology": "From Greek 'kynosoura' (dog's tail), the ancient name for Ursa Minor and the North Star.",
+    "tamilMeaning": "அனைவரின் கவனத்தையும் ஈர்க்கும் மையப் புள்ளி."
+  },
+  {
+    "word": "Phantasmagoria",
+    "phonetic": "/fænˌtæzməˈɡɔːriə/",
+    "partOfSpeech": "noun",
+    "meaning": "A shifting, dreamlike sequence of real or imagined figures and images.",
+    "example": "The festival parade felt like a phantasmagoria of lanterns, masks, and drums.",
+    "etymology": "Coined in 1802 from French 'fantasmagorie', from Greek 'phantasma' (ghost) + 'agora' (assembly).",
+    "tamilMeaning": "கனவு போல மாறிக்கொண்டே இருக்கும் விசித்திரமான காட்சிகளின் தொடர்ச்சி."
+  },
+  {
+    "word": "Eloquence",
+    "phonetic": "/ˈɛləkwəns/",
+    "partOfSpeech": "noun",
+    "meaning": "Fluent, persuasive, and graceful expression in speech or writing.",
+    "example": "With quiet eloquence, the botanist explained why the marshland mattered.",
+    "etymology": "From Latin 'eloquentia', from 'eloqui' (to speak out).",
+    "tamilMeaning": "தெளிவான, அழகான மற்றும் மனதைக் கவரும் பேச்சுத் திறன்."
+  },
+  {
+    "word": "Ataraxia",
+    "phonetic": "/ˌætəˈræksiə/",
+    "partOfSpeech": "noun",
+    "meaning": "A serene state of untroubled, lucid calmness free from distress.",
+    "example": "Ancient Stoics pursued ataraxia by focusing solely on what lay within their control.",
+    "etymology": "From Greek 'ataraxia' (impassiveness), from 'a-' (not) + 'tarassein' (to disturb).",
+    "tamilMeaning": "கவலையும் கலக்கமும் இல்லாத ஆழ்ந்த மன அமைதி."
+  },
+  {
+    "word": "Brumal",
+    "phonetic": "/ˈbruːməl/",
+    "partOfSpeech": "adjective",
+    "meaning": "Of or characteristic of winter; wintry and cold.",
+    "example": "Brumal mists rolled across the moor before daybreak.",
+    "etymology": "From Latin 'brumalis' (wintry), from 'bruma' (winter solstice, shortest day).",
+    "tamilMeaning": "குளிர்காலத்தைச் சார்ந்த; கடும் குளிரான."
+  },
+  {
+    "word": "Cacotopia",
+    "phonetic": "/ˌkækəˈtoʊpiə/",
+    "partOfSpeech": "noun",
+    "meaning": "An imagined worst possible society; a synonym for dystopia.",
+    "example": "Jeremy Bentham coined 'cacotopia' decades before 'dystopia' entered common use.",
+    "etymology": "From Greek 'kakos' (bad) + 'topos' (place).",
+    "tamilMeaning": "கற்பனை செய்யக்கூடிய மிக மோசமான சமூகம் (டிஸ்டோபியா)."
+  },
+  {
+    "word": "Dactylion",
+    "phonetic": "/dækˈtɪliən/",
+    "partOfSpeech": "noun",
+    "meaning": "The tip of the middle finger, used as a reference point in anatomy.",
+    "example": "The tailor measured arm reach from the shoulder down to the dactylion.",
+    "etymology": "From Greek 'daktylion' (fingertip), diminutive of 'daktylos' (finger).",
+    "tamilMeaning": "நடுவிரலின் நுனிப் பகுதி."
+  },
+  {
+    "word": "Eburnean",
+    "phonetic": "/ɪˈbɜːrniən/",
+    "partOfSpeech": "adjective",
+    "meaning": "Made of, or resembling, smooth white ivory.",
+    "example": "The piano keys had an eburnean sheen worn smooth by generations of practice.",
+    "etymology": "From Latin 'eburneus' (of ivory), from 'ebur' (ivory).",
+    "tamilMeaning": "தந்தத்தால் ஆனது போன்ற வெண்மையும் மென்மையும் கொண்ட."
+  },
+  {
+    "word": "Fugacious",
+    "phonetic": "/fjuːˈɡeɪʃəs/",
+    "partOfSpeech": "adjective",
+    "meaning": "Fleeting, transitory, or quick to fade away.",
+    "example": "Wild poppies are fugacious blooms, shedding their petals within days.",
+    "etymology": "From Latin 'fugax, fugacis' (swift, fleeing), from 'fugere' (to flee).",
+    "tamilMeaning": "விரைவில் மறைந்துவிடும்; நிலைத்திருக்காத."
+  },
+  {
+    "word": "Galeanthropy",
+    "phonetic": "/ˌɡeɪliˈænθrəpi/",
+    "partOfSpeech": "noun",
+    "meaning": "A rare delusion in which a person believes they have transformed into a cat.",
+    "example": "Medical folktales occasionally recorded cases of galeanthropy alongside lycanthropy.",
+    "etymology": "From Greek 'gale' (weasel, cat) + 'anthropos' (human).",
+    "tamilMeaning": "தான் ஒரு பூனையாக மாறிவிட்டதாக நம்பும் அரிய மனப் பிரமை."
+  },
+  {
+    "word": "Hodiernal",
+    "phonetic": "/ˌhoʊdiˈɜːrnəl/",
+    "partOfSpeech": "adjective",
+    "meaning": "Belonging to or occurring on the present day.",
+    "example": "His journal focused on hodiernal details—weather, bread prices, and passing conversations.",
+    "etymology": "From Latin 'hodiernus' (of today), from 'hodie' (today).",
+    "tamilMeaning": "இன்றைய நாளைச் சார்ந்த."
+  },
+  {
+    "word": "Irenic",
+    "phonetic": "/aɪˈrɛnɪk/",
+    "partOfSpeech": "adjective",
+    "meaning": "Aiming or aimed at peace, reconciliation, and harmony.",
+    "example": "Her irenic tone cooled a debate that had threatened to divide the committee.",
+    "etymology": "From Greek 'eirenikos' (peaceful), from 'eirene' (peace).",
+    "tamilMeaning": "அமைதியையும் நல்லிணக்கத்தையும் ஏற்படுத்தும் நோக்கம் கொண்ட."
+  },
+  {
+    "word": "Jentacular",
+    "phonetic": "/dʒɛnˈtækjʊlər/",
+    "partOfSpeech": "adjective",
+    "meaning": "Relating to breakfast or the morning meal.",
+    "example": "He guarded his jentacular ritual of black coffee and quiet reading.",
+    "etymology": "From Latin 'jentaculum' (breakfast), from 'jejunus' (fasting).",
+    "tamilMeaning": "காலை உணவைச் சார்ந்த."
+  },
+  {
+    "word": "Keraunophilia",
+    "phonetic": "/kɪˌrɔːnəˈfɪliə/",
+    "partOfSpeech": "noun",
+    "meaning": "A fascination with or love of thunder and lightning.",
+    "example": "Driven by keraunophilia, she set up her tripod whenever summer squalls gathered.",
+    "etymology": "From Greek 'keraunos' (thunderbolt) + 'philia' (love).",
+    "tamilMeaning": "இடி மற்றும் மின்னலின் மீது உள்ள அதீத ஆர்வம்."
+  },
+  {
+    "word": "Lachrymose",
+    "phonetic": "/ˈlækrɪmoʊs/",
+    "partOfSpeech": "adjective",
+    "meaning": "Tearful, mournful, or inclined to induce tears.",
+    "example": "The violin solo gave the final act a deeply lachrymose farewell.",
+    "etymology": "From Latin 'lacrimosus' (tearful), from 'lacrima' (tear).",
+    "tamilMeaning": "கண்ணீர் வரவழைக்கும் அல்லது அழுகை நிறைந்த சோகமான."
+  },
+  {
+    "word": "Matutinal",
+    "phonetic": "/məˈtjuːtɪnəl/",
+    "partOfSpeech": "adjective",
+    "meaning": "Of or occurring in the early morning.",
+    "example": "Bakers keep a matutinal schedule, lighting their ovens long before sunrise.",
+    "etymology": "From Latin 'matutinus' (of the morning), from 'Matuta' (Roman goddess of dawn).",
+    "tamilMeaning": "அதிகாலை நேரத்தில் நிகழும்."
+  },
+  {
+    "word": "Nidificate",
+    "phonetic": "/ˈnɪdɪfɪkeɪt/",
+    "partOfSpeech": "verb",
+    "meaning": "To build a nest.",
+    "example": "Swallows return to the same eaves every April to nidificate.",
+    "etymology": "From Latin 'nidificare', from 'nidus' (nest) + 'facere' (to make).",
+    "tamilMeaning": "பறவைகள் கூடு கட்டுதல்."
+  },
+  {
+    "word": "Opsimath",
+    "phonetic": "/ˈɒpsɪmæθ/",
+    "partOfSpeech": "noun",
+    "meaning": "A person who begins to learn or study late in life.",
+    "example": "Starting astrophysics at sixty-five, she became an inspiring opsimath.",
+    "etymology": "From Greek 'opsimathes', from 'opse' (late) + 'manthanein' (to learn).",
+    "tamilMeaning": "வாழ்வின் பிற்பகுதியில் (முதுமையில்) புதிதாகக் கற்கத் தொடங்குபவர்."
+  },
+  {
+    "word": "Pauciloquent",
+    "phonetic": "/pɔːˈsɪləkwənt/",
+    "partOfSpeech": "adjective",
+    "meaning": "Uttering very few words; habitually brief in speech.",
+    "example": "The pauciloquent captain answered lengthy questions with a single nod or phrase.",
+    "etymology": "From Latin 'paucus' (few) + 'loqui' (to speak).",
+    "tamilMeaning": "மிகக் குறைவான வார்த்தைகளைப் பேசும்; அளவாகப் பேசுபவர்."
+  },
+  {
+    "word": "Querulous",
+    "phonetic": "/ˈkwɛrjʊləs/",
+    "partOfSpeech": "adjective",
+    "meaning": "Habitually complaining in a petulant or whining manner.",
+    "example": "A querulous note crept into his voice whenever the train was delayed.",
+    "etymology": "From Latin 'querulus' (complaining), from 'queri' (to complain).",
+    "tamilMeaning": "எப்போதும் எரிச்சலுடன் புகார் சொல்லிக்கொண்டே இருக்கும்."
+  },
+  {
+    "word": "Rutilant",
+    "phonetic": "/ˈruːtɪlənt/",
+    "partOfSpeech": "adjective",
+    "meaning": "Glowing or shining with a reddish or golden light.",
+    "example": "The rutilant embers warmed the stone hearth long after midnight.",
+    "etymology": "From Latin 'rutilans', present participle of 'rutilare' (to glow red).",
+    "tamilMeaning": "சிவப்பு அல்லது பொன்னிறத்தில் பிரகாசமாக ஒளிரும்."
+  },
+  {
+    "word": "Sciamachy",
+    "phonetic": "/saɪˈæməki/",
+    "partOfSpeech": "noun",
+    "meaning": "Fighting with shadows; an imaginary or futile struggle.",
+    "example": "Arguing against straw-man objections is little more than philosophical sciamachy.",
+    "etymology": "From Greek 'skiamachia', from 'skia' (shadow) + 'mache' (battle).",
+    "tamilMeaning": "நிழலுடன் சண்டையிடுதல்; பயனற்ற அல்லது கற்பனையான போராட்டம்."
+  },
+  {
+    "word": "Tinnitus",
+    "phonetic": "/ˈtɪnɪtəs/",
+    "partOfSpeech": "noun",
+    "meaning": "A perception of ringing or buzzing in the ears without an external sound source.",
+    "example": "After the loud concert, a faint tinnitus lingered until morning.",
+    "etymology": "From Latin 'tinnitus' (ringing), from 'tinnire' (to ring or tinkle).",
+    "tamilMeaning": "வெளிப்புறச் சத்தம் இல்லாமலேயே காதுக்குள் தொடர்ந்து கேட்கும் ரீங்கார சத்தம்."
+  },
+  {
+    "word": "Uliginous",
+    "phonetic": "/juːˈlɪdʒɪnəs/",
+    "partOfSpeech": "adjective",
+    "meaning": "Muddy, swampy, or growing in marshy ground.",
+    "example": "Reed warblers thrive along the uliginous banks of the estuary.",
+    "etymology": "From Latin 'uliginosus' (marshy), from 'uligo' (moisture, marsh).",
+    "tamilMeaning": "சேறும் சகதியுமான அல்லது சதுப்பு நிலத்தில் வளரும்."
+  },
+  {
+    "word": "Vesperal",
+    "phonetic": "/ˈvɛspərəl/",
+    "partOfSpeech": "adjective",
+    "meaning": "Relating to evening or the late afternoon.",
+    "example": "A vesperal hush settled over the harbor as fishing boats returned.",
+    "etymology": "From Latin 'vesper' (evening, evening star).",
+    "tamilMeaning": "மாலை நேரத்தைச் சார்ந்த."
+  },
+  {
+    "word": "Widdershins",
+    "phonetic": "/ˈwɪdərʃɪnz/",
+    "partOfSpeech": "adverb",
+    "meaning": "In a direction contrary to the sun's course; counterclockwise.",
+    "example": "Folklore warned travelers never to walk widdershins around an ancient standing stone.",
+    "etymology": "From Middle Low German 'weddersinnes' (against the way), from 'weder' (against) + 'sin' (direction).",
+    "tamilMeaning": "சூரியனின் இயக்கத்திற்கு எதிர்திசையில் (கடிகார எதிர் திசையில்)."
+  },
+  {
+    "word": "Xenodochial",
+    "phonetic": "/ˌzɛnəˈdoʊkiəl/",
+    "partOfSpeech": "adjective",
+    "meaning": "Friendly, welcoming, and hospitable to strangers or guests.",
+    "example": "The mountain innkeepers were famously xenodochial toward weary hikers.",
+    "etymology": "From Greek 'xenodochos' (receiving strangers), from 'xenos' (stranger) + 'dechesthai' (to receive).",
+    "tamilMeaning": "அந்நியர்களையும் விருந்தினர்களையும் அன்புடன் வரவேற்று உபசரிக்கும்."
+  },
+  {
+    "word": "Yestereve",
+    "phonetic": "/ˈjɛstəriːv/",
+    "partOfSpeech": "noun",
+    "meaning": "Yesterday evening; the eve of yesterday.",
+    "example": "The lantern festival began at yestereve and lasted until dawn.",
+    "etymology": "From Old English 'geostran' (yesterday) + 'æfen' (evening).",
+    "tamilMeaning": "நேற்று மாலை."
+  },
+  {
+    "word": "Zugzwang",
+    "phonetic": "/ˈtsuːɡtsvɑːŋ/",
+    "partOfSpeech": "noun",
+    "meaning": "A situation in chess or strategy where any legal move puts a player at a disadvantage.",
+    "example": "With only her king left to move, Black fell into fatal zugzwang.",
+    "etymology": "From German 'Zug' (move) + 'Zwang' (compulsion).",
+    "tamilMeaning": "சதுரங்கத்தில் எந்த நகர்வைச் செய்தாலும் பாதகமாகவே முடியும் கட்டாய நிலை."
+  },
+  {
+    "word": "Abecedarian",
+    "phonetic": "/ˌeɪbiːsiːˈdɛəriən/",
+    "partOfSpeech": "noun",
+    "meaning": "A beginner learning the rudiments of a subject, or arranged alphabetically.",
+    "example": "Even an abecedarian in astronomy can spot Orion on a clear winter night.",
+    "etymology": "From Medieval Latin 'abecedarius' (alphabetical), named after the letters A-B-C-D.",
+    "tamilMeaning": "ஒரு துறையின் அடிப்படைகளைக் கற்கத் தொடங்கும் புதியவர்; அல்லது அகர வரிசைப்படி."
+  },
+  {
+    "word": "Batrachomyomachy",
+    "phonetic": "/ˌbætrəkoʊmaɪˈɒməki/",
+    "partOfSpeech": "noun",
+    "meaning": "A silly, trivial quarrel blown out of all proportion.",
+    "example": "The neighborhood dispute over a hedge grew into a full-blown batrachomyomachy.",
+    "etymology": "From 'Batrachomyomachia' (Battle of Frogs and Mice), an ancient Greek parody of the Iliad.",
+    "tamilMeaning": "சிறிய விஷயத்திற்காகப் பெரிதாக்கப்படும் முட்டாள்தனமான சண்டை."
+  },
+  {
+    "word": "Cachinnate",
+    "phonetic": "/ˈkækɪneɪt/",
+    "partOfSpeech": "verb",
+    "meaning": "To laugh loudly or convulsively.",
+    "example": "The comedian's deadpan delivery made the entire theater cachinnate.",
+    "etymology": "From Latin 'cachinnare' (to laugh aloud), of imitative origin.",
+    "tamilMeaning": "சத்தமாகவும் கட்டுப்படுத்த முடியாமலும் வாய்விட்டுச் சிரித்தல்."
+  },
+  {
+    "word": "Deipnosophist",
+    "phonetic": "/daɪpˈnɒsəfɪst/",
+    "partOfSpeech": "noun",
+    "meaning": "A person adept at learned, witty conversation around the dinner table.",
+    "example": "Every Friday supper turned into a gathering of cheerful deipnosophists.",
+    "etymology": "From Greek 'deipnosophistes', from 'deipnon' (dinner) + 'sophistes' (wise person).",
+    "tamilMeaning": "விருந்து மேசையில் அறிவுப்பூர்வமாகவும் நகைச்சுவையாகவும் உரையாடுவதில் வல்லவர்."
+  },
+  {
+    "word": "Elysian",
+    "phonetic": "/ɪˈlɪʒən/",
+    "partOfSpeech": "adjective",
+    "meaning": "Blissful, serene, and divinely peaceful.",
+    "example": "Orchards in full bloom gave the valley an Elysian calm.",
+    "etymology": "From Greek 'Elysion', the mythical paradise of the blessed.",
+    "tamilMeaning": "தெய்வீகமான அமைதியும் பேரானந்தமும் நிறைந்த."
+  },
+  {
+    "word": "Floccinaucinihilipilification",
+    "phonetic": "/ˌflɒksɪˌnɔːsɪˌnaɪhɪlɪˌpɪlɪfɪˈkeɪʃən/",
+    "partOfSpeech": "noun",
+    "meaning": "The habit or act of estimating something as worthless.",
+    "example": "The critic's dismissal was an exercise in sheer floccinaucinihilipilification.",
+    "etymology": "Jocularly coined in the 18th century by combining four Latin words meaning 'at nothing' or 'of little value'.",
+    "tamilMeaning": "ஒரு விஷயத்தை மதிப்பற்றது எனக் கருதிப் புறக்கணிக்கும் பழக்கம்."
+  },
+  {
+    "word": "Garrulous",
+    "phonetic": "/ˈɡærələs/",
+    "partOfSpeech": "adjective",
+    "meaning": "Excessively talkative, especially about trivial matters.",
+    "example": "The garrulous barber recounted every detail of town gossip.",
+    "etymology": "From Latin 'garrulus' (chattering), from 'garrire' (to chatter).",
+    "tamilMeaning": "தேவையற்ற சின்ன விஷயங்களைப் பற்றி ஓயாமல் பேசிக்கொண்டே இருக்கும்."
+  },
+  {
+    "word": "Hypnagogic",
+    "phonetic": "/ˌhɪpnəˈɡɒdʒɪk/",
+    "partOfSpeech": "adjective",
+    "meaning": "Relating to the transitional state of consciousness just before falling asleep.",
+    "example": "Many inventors credit hypnagogic reveries for their most original ideas.",
+    "etymology": "From Greek 'hypnos' (sleep) + 'agogos' (leading).",
+    "tamilMeaning": "தூக்கத்திற்குச் சற்று முன்புள்ள அரைத் தூக்க மனநிலை."
+  },
+  {
+    "word": "Inchoate",
+    "phonetic": "/ɪnˈkoʊɪt/",
+    "partOfSpeech": "adjective",
+    "meaning": "Just begun and not yet fully formed or developed.",
+    "example": "Her notebook was filled with inchoate sketches for a future novel.",
+    "etymology": "From Latin 'inchoatus', past participle of 'inchoare' (to begin).",
+    "tamilMeaning": "இப்போதுதான் தொடங்கப்பட்டு இன்னும் முழுமையடையாத."
+  },
+  {
+    "word": "Jejune",
+    "phonetic": "/dʒɪˈdʒuːn/",
+    "partOfSpeech": "adjective",
+    "meaning": "Naive, simplistic, and lacking intellectual nourishment or interest.",
+    "example": "The sequel offered only jejune clichés where the original had real depth.",
+    "etymology": "From Latin 'jejunus' (fasting, hungry, barren).",
+    "tamilMeaning": "ஆழமற்ற, சலிப்பூட்டும் மற்றும் முதிர்ச்சியற்ற."
+  },
+  {
+    "word": "Kenspeckle",
+    "phonetic": "/ˈkɛnspɛkəl/",
+    "partOfSpeech": "adjective",
+    "meaning": "Easily recognized; conspicuous or distinctive in appearance.",
+    "example": "His bright saffron scarf made him kenspeckle in the crowded market.",
+    "etymology": "Scots and Northern English, from 'ken' (to know) + 'speckle' (mark, spot).",
+    "tamilMeaning": "எளிதில் அடையாளம் காணக்கூடிய; தனித்துவமாகத் தெரியும்."
+  },
+  {
+    "word": "Lucubration",
+    "phonetic": "/ˌluːkjʊˈbreɪʃən/",
+    "partOfSpeech": "noun",
+    "meaning": "Laborious study or writing conducted late at night by artificial light.",
+    "example": "Months of quiet lucubration produced a remarkably thorough monograph.",
+    "etymology": "From Latin 'lucubratio' (working by candlelight), from 'lux' (light).",
+    "tamilMeaning": "இரவு நேரத்தில் விளக்கொளியில் ஆழ்ந்து படிப்பது அல்லது எழுதுவது."
+  },
+  {
+    "word": "Maudlin",
+    "phonetic": "/ˈmɔːdlɪn/",
+    "partOfSpeech": "adjective",
+    "meaning": "Self-pityingly or tearfully sentimental.",
+    "example": "The farewell speech avoided becoming maudlin by ending on a witty anecdote.",
+    "etymology": "From Mary Magdalene, often depicted weeping in medieval art.",
+    "tamilMeaning": "அதிகப்படியான சுயபரிதாபமும் சோக உணர்ச்சியும் கொண்ட."
+  },
+  {
+    "word": "Nudiustertian",
+    "phonetic": "/ˌnjuːdiəsˈtɜːrʃən/",
+    "partOfSpeech": "adjective",
+    "meaning": "Relating to the day before yesterday.",
+    "example": "He checked his nudiustertian notes to verify when the package had arrived.",
+    "etymology": "From Latin 'nudius tertius' (now is the third day, i.e., the day before yesterday).",
+    "tamilMeaning": "முந்தாநாளைச் (நேற்றுக்கு முந்தைய நாள்) சார்ந்த."
+  },
+  {
+    "word": "Oscitancy",
+    "phonetic": "/ˈɒsɪtənsi/",
+    "partOfSpeech": "noun",
+    "meaning": "The act of yawning; drowsiness or careless inattention.",
+    "example": "A warm lecture room after lunch invites widespread oscitancy.",
+    "etymology": "From Latin 'oscitantia', from 'oscitare' (to yawn).",
+    "tamilMeaning": "கொட்டாவி விடுதல்; சோம்பல் அல்லது கவனக்குறைவு."
+  },
+  {
+    "word": "Peripatetic",
+    "phonetic": "/ˌpɛrɪpəˈtɛtɪk/",
+    "partOfSpeech": "adjective",
+    "meaning": "Traveling from place to place; working or walking while conversing.",
+    "example": "Aristotle's peripatetic lectures took place while strolling the Lyceum walkways.",
+    "etymology": "From Greek 'peripatetikos' (given to walking about), from 'peri-' (around) + 'patein' (to walk).",
+    "tamilMeaning": "ஓரிடத்தில் தங்காமல் சுற்றித் திரிந்து பணியாற்றும் அல்லது நடந்துகொண்டே கற்பிக்கும்."
+  },
+  {
+    "word": "Quincunx",
+    "phonetic": "/ˈkwɪŋkʌŋks/",
+    "partOfSpeech": "noun",
+    "meaning": "An arrangement of five objects with four at the corners of a square and one in the center.",
+    "example": "The orchardist planted apple trees in a quincunx to maximize sunlight.",
+    "etymology": "From Latin 'quincunx' (five-twelfths), marked on Roman coins by five dots like a die.",
+    "tamilMeaning": "சதுரத்தின் நான்கு மூலைகளிலும் நடுவிலும் என ஐந்து பொருட்கள் அமைந்த வடிவம்."
+  },
+  {
+    "word": "Recrudescence",
+    "phonetic": "/ˌriːkruːˈdɛsəns/",
+    "partOfSpeech": "noun",
+    "meaning": "The sudden breaking out again of something undesirable after a period of calm.",
+    "example": "Early frosts brought a brief recrudescence of winter chills in April.",
+    "etymology": "From Latin 'recrudescere' (to become raw again), from 're-' + 'crudus' (raw).",
+    "tamilMeaning": "அடங்கியிருந்த ஒரு விரும்பத்தகாத விஷயம் மீண்டும் திடீரெனத் தலைதூக்குதல்."
+  },
+  {
+    "word": "Sempiternal",
+    "phonetic": "/ˌsɛmpɪˈtɜːrnəl/",
+    "partOfSpeech": "adjective",
+    "meaning": "Everlasting and eternal; enduring without end.",
+    "example": "Poets often contrast mortal haste with the sempiternal rhythm of the tides.",
+    "etymology": "From Latin 'sempiternus', from 'semper' (always) + 'aeternus' (eternal).",
+    "tamilMeaning": "முடிவில்லாத, என்றென்றும் நிலைத்திருக்கும்."
+  },
+  {
+    "word": "Tintinnabulation",
+    "phonetic": "/ˌtɪntɪˌnæbjʊˈleɪʃən/",
+    "partOfSpeech": "noun",
+    "meaning": "A ringing or tinkling sound, as of small bells.",
+    "example": "Edgar Allan Poe popularized the word 'tintinnabulation' in his poem 'The Bells'.",
+    "etymology": "From Latin 'tintinnabulum' (a little bell), from 'tintinnare' (to jingle).",
+    "tamilMeaning": "சிறு மணிகளின் இனிய கிலுகிலுப்பு ஓசை."
+  },
+  {
+    "word": "Ubiety",
+    "phonetic": "/juːˈbaɪɪti/",
+    "partOfSpeech": "noun",
+    "meaning": "The state of being in a definite place; whereness.",
+    "example": "Scholastic thinkers debated the ubiety of non-physical entities.",
+    "etymology": "From Modern Latin 'ubietas', from Latin 'ubi' (where).",
+    "tamilMeaning": "ஒரு குறிப்பிட்ட இடத்தில் இருக்கும் நிலை."
+  },
+  {
+    "word": "Verisimilitude",
+    "phonetic": "/ˌvɛrɪsɪˈmɪlɪtjuːd/",
+    "partOfSpeech": "noun",
+    "meaning": "The appearance of being true, real, or probable.",
+    "example": "Period costumes and authentic dialect gave the film striking verisimilitude.",
+    "etymology": "From Latin 'verisimilitudo', from 'verus' (true) + 'similis' (like).",
+    "tamilMeaning": "உண்மை போலவோ நம்பத்தகுந்தது போலவோ தோன்றும் தன்மை."
+  },
+  {
+    "word": "Weltschmerz",
+    "phonetic": "/ˈvɛltʃmɛərts/",
+    "partOfSpeech": "noun",
+    "meaning": "A feeling of melancholy and world-weariness caused by the gap between ideal and reality.",
+    "example": "Nineteenth-century Romantic verse is steeped in gentle weltschmerz.",
+    "etymology": "From German 'Welt' (world) + 'Schmerz' (pain), coined by Jean Paul.",
+    "tamilMeaning": "உலகின் நிஜத்திற்கும் இலட்சியத்திற்கும் இடையிலான இடைவெளியால் ஏற்படும் ஆழ்ந்த மனச்சோர்வு."
+  },
+  {
+    "word": "Zaftig",
+    "phonetic": "/ˈzɑːftɪɡ/",
+    "partOfSpeech": "adjective",
+    "meaning": "Having a full, pleasantly rounded figure; juicy or full-bodied.",
+    "example": "Rubens' portraits celebrate zaftig grace and warm vitality.",
+    "etymology": "From Yiddish 'zaftik' (juicy), related to German 'saftig'.",
+    "tamilMeaning": "நிறைவான, ஆரோக்கியமான மற்றும் கவர்ச்சியான தோற்றமுடைய."
+  }
+]

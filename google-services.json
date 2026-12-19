@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "394261798089",
+    "project_id": "project-f2d2b96f-403d-4fee-9af",
+    "storage_bucket": "project-f2d2b96f-403d-4fee-9af.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:394261798089:android:9e3b7dac771b16832e0118",
+        "android_client_info": {
+          "package_name": "com.lexirare.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "394261798089-a25h10npen43om0slnkphmuc9dsqhuf5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2-p-tSinE4W-9LMyqt4GyWq_9agYnkog"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "394261798089-a25h10npen43om0slnkphmuc9dsqhuf5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
